@@ -1,7 +1,7 @@
 {
   "name": "hexcasting.action.hexcasting:colorize",
   "category": "hexcasting:patterns/spells",
-  "icon": "hexcasting:pride_colorizer_gay",
+  "icon": "hexcasting:dye_colorizer_red",
   "sortnum": 5,
   "advancement": "hexcasting:root",
   "read_by_default": true,

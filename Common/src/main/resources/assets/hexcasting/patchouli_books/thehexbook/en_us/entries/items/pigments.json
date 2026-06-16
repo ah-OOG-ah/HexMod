@@ -29,46 +29,6 @@
         "hexcasting:dye_colorizer_red"
       ]
     },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "hexcasting:pride_colorizer_agender",
-      "recipe2": "hexcasting:pride_colorizer_aroace"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "hexcasting:pride_colorizer_aromantic",
-      "recipe2": "hexcasting:pride_colorizer_asexual"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "hexcasting:pride_colorizer_bisexual",
-      "recipe2": "hexcasting:pride_colorizer_demiboy"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "hexcasting:pride_colorizer_demigirl",
-      "recipe2": "hexcasting:pride_colorizer_gay"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "hexcasting:pride_colorizer_genderfluid",
-      "recipe2": "hexcasting:pride_colorizer_genderqueer"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "hexcasting:pride_colorizer_intersex",
-      "recipe2": "hexcasting:pride_colorizer_lesbian"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "hexcasting:pride_colorizer_nonbinary",
-      "recipe2": "hexcasting:pride_colorizer_pansexual"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "hexcasting:pride_colorizer_plural",
-      "recipe2": "hexcasting:pride_colorizer_transgender"
-    },
     "hexcasting.page.pigments.special",
     {
       "type": "patchouli:crafting",

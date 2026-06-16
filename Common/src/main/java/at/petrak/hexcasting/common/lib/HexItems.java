@@ -139,14 +139,6 @@ public class HexItems {
         }
         return out;
     });
-    public static final EnumMap<ItemPridePigment.Type, ItemPridePigment> PRIDE_PIGMENTS = Util.make(() -> {
-        var out = new EnumMap<ItemPridePigment.Type, ItemPridePigment>(ItemPridePigment.Type.class);
-        for (var politicsInMyVidya : ItemPridePigment.Type.values()) {
-            out.put(politicsInMyVidya, make("pride_colorizer_" + politicsInMyVidya.getName(),
-                    new ItemPridePigment(politicsInMyVidya, unstackable())));
-        }
-        return out;
-    });
 
     public static final Item UUID_PIGMENT = make("uuid_colorizer", new ItemUUIDPigment(unstackable()));
     public static final Item DEFAULT_PIGMENT = make("default_colorizer",

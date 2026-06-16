@@ -6,7 +6,6 @@ import at.petrak.hexcasting.common.blocks.BlockQuenchedAllay;
 import at.petrak.hexcasting.common.items.ItemStaff;
 import at.petrak.hexcasting.common.items.magic.ItemMediaBattery;
 import at.petrak.hexcasting.common.items.magic.ItemPackagedHex;
-import at.petrak.hexcasting.common.items.pigment.ItemPridePigment;
 import at.petrak.hexcasting.common.items.storage.ItemFocus;
 import at.petrak.hexcasting.common.items.storage.ItemScroll;
 import at.petrak.hexcasting.common.items.storage.ItemSlate;
@@ -148,11 +147,6 @@ public class HexItemModels extends PaucalItemModelProvider {
             singleTexture(getPath(HexItems.DYE_PIGMENTS.get(dye)),
                 ResourceLocation.withDefaultNamespace("item/generated"),
                 "layer0", modLoc("item/colorizer/dye_" + dye.getName()));
-        }
-        for (var type : ItemPridePigment.Type.values()) {
-            singleTexture(getPath(HexItems.PRIDE_PIGMENTS.get(type)),
-                ResourceLocation.withDefaultNamespace("item/generated"),
-                "layer0", modLoc("item/colorizer/pride_" + type.getName()));
         }
         singleTexture(getPath(HexItems.UUID_PIGMENT), ResourceLocation.withDefaultNamespace("item/generated"),
             "layer0", modLoc("item/colorizer/uuid"));
